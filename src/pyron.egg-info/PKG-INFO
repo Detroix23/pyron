@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
-Name: rng_detroix23
-Version: 0.1.0
+Name: pyron
+Version: 0.0.1
 Summary: Random number generators in Python.
 Author-email: Detroix23 <detroix23@gmail.com>
 License-Expression: CC-BY-4.0
@@ -8,7 +8,7 @@ Project-URL: Repository, https://github.com/Detroix23/
 Classifier: Programming Language :: Python :: 3
 Classifier: Operating System :: OS Independent
 Classifier: Natural Language :: English
-Requires-Python: >=3.14
+Requires-Python: >=3.13
 Description-Content-Type: text/markdown
 License-File: LICENSE.md
 Dynamic: license-file
