@@ -12,7 +12,9 @@ classifiers = [
     "Operating System :: OS Independent",
     "Natural Language :: English",
 ]
-dependencies = []
+dependencies = [
+    "sympy"
+]
 
 license = "CC-BY-4.0"
 license-files = ["LICENSE.md"]

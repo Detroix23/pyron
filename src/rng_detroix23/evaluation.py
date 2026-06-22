@@ -68,3 +68,15 @@ def probabilities(law: dict[int, float]) -> ProbabilityStatistics:
     )
 
 
+def analyze(values: list[int]) -> None:
+    """
+    Analyze the data set `values` and prints statistics.
+    """
+    print(f"Values (l={len(values)}): ")
+    print(values[:50])
+
+    law: dict[int, float] = list_to_law(values)
+
+    print(probabilities(law))
+
+    return
